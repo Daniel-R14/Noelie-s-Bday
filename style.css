@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #ff4d9d, #ff99cc, #ff66b2);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding-top: 80px;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+#welcome-photo {
+    width: 300px;
+    border-radius: 25px;
+    margin: 30px 0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+#welcome-photo, .welcome-photo {
+    width: 300px;
+    border-radius: 25px;
+    margin: 30px 0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+#countdown {
+    font-size: 26px;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+.gallery img,
+.gallery video {
+    width: 220px;
+    margin: 15px;
+    border-radius: 25px;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.gallery img:hover,
+.gallery video:hover {
+    transform: scale(1.1);
+}
+
+/* Modal pour images */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.95);
+    justify-content: center;
+    align-items: center;
+}
+
+#modalContent img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 20px;
+}
+
+.close {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Bouton surprise */
+.surprise-btn {
+    padding: 14px 30px;
+    font-size: 18px;
+    border-radius: 40px;
+    border: none;
+    background: white;
+    color: #ff4d9d;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.surprise-btn:hover {
+    background: #ff2e88;
+    color: white;
+}
+
+/* Popup */
+.popup {
+    display: none; /* caché par défaut */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center; /* centre horizontalement */
+    align-items: center;     /* centre verticalement */
+    z-index: 1000;
+}
+
+.popup-content {
+    background: #8d0486;
+    padding: 40px;
+    border-radius: 25px;
+    width: 85%;
+    max-width: 500px;
+    color: white;
+    text-align: center; /* centre le texte */
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    font-family: Arial, sans-serif;
+}
+
+/* Vidéos directement visibles */
+.gallery video {
+    width: 220px; /* taille uniforme */
+    border-radius: 25px;
+    margin: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Falling Hearts */
+.hearts::before {
+    content: "💖 💕 💗 💞 💘 💓";
+    position: fixed;
+    width: 100%;
+    font-size: 24px;
+    animation: fall 12s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+}
+
+.welcome-photo {
+    width: 300px;
+    border-radius: 25px;
+    margin: 30px 0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}

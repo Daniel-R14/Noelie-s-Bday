@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Galerie de Dena 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+    <h1>📸 Galerie de Kouassi Dena Deborah Ange Noelie</h1>
+
+    <div id="countdown"></div>
+
+    <!-- Bouton surprise -->
+    <button class="surprise-btn" onclick="showSurprise()">
+        touch me 🤪
+    </button>
+
+    <div class="gallery">
+        <!-- Images -->
+        <img src="Media 1.jpeg" onclick="openModal(0)">
+        <img src="Media 2.jpeg" onclick="openModal(1)">
+        <img src="Media 3.jpeg" onclick="openModal(2)">
+        <img src="Media 4.jpeg" onclick="openModal(3)">
+        <img src="Media 5.jpeg" onclick="openModal(4)">
+        <img src="Media 6.jpeg" onclick="openModal(5)">      
+        <img src="Media 7.jpeg" onclick="openModal(6)">
+        <img src="Media 8.jpeg" onclick="openModal(7)">
+        <img src="Media 9.jpeg" onclick="openModal(8)">
+        <img src="Media 10.jpeg" onclick="openModal(9)">
+        <img src="Media 11.jpeg" onclick="openModal(10)">
+        <img src="Media 12.jpeg" onclick="openModal(11)">
+        <img src="Media 13.jpeg" onclick="openModal(12)">
+        <img src="Media 14.jpeg" onclick="openModal(13)">
+        <img src="Media 15.jpeg" onclick="openModal(14)">
+        <img src="Media 16.jpeg" onclick="openModal(15)">
+        <img src="Media 17.jpeg" onclick="openModal(16)">
+        <img src="Media 18.jpeg" onclick="openModal(17)">
+     </div>
+</div>
+
+<!-- Fullscreen Modal pour les images seulement -->
+<div id="modal" class="modal">
+    <span class="close" onclick="closeModal()">✖</span>
+    <div id="modalContent"></div>
+</div>
+
+<!-- Popup Surprise -->
+<div id="surprisePopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closeSurprise()">✖</span>
+        <h2>💖 From your big bro 💖</h2>
+        <p>
+            Joyeux anniversaire ma petite sœur adorée 🎉 🎂 
+            ma partenaire de bêtises, ma confidente, ma meilleure amie…
+            joyeux 20 ans de bonheur, de succès et d’amour 
+            amuse-toi bien aujourd’hui, profite de chaque instant et continue d’être la personne incroyable que tu es 🌟 
+            Mais n’oublie pas…  
+            Même à 20 ans… je reste ton grand frère 😌😂  
+
+            Je t’aime fort 💕
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
